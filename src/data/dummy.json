@@ -1,0 +1,13 @@
+{
+  "id": "training_dummy",
+  "name": "Training Dummy",
+  "maxHealth": 150,
+  "maxStamina": 0,
+  "walkSpeed": 0,
+  "sprintSpeed": 0,
+  "jumpVelocity": 0,
+  "gravity": 20.0,
+  "capsuleHalfHeight": 0.6,
+  "capsuleRadius": 0.38,
+  "respawnDelay": 2.0
+}

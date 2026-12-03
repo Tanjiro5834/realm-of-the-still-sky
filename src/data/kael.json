@@ -1,0 +1,64 @@
+{
+  "id": "kael",
+  "name": "Kael",
+  "maxHealth": 100,
+  "maxStamina": 100,
+  "staminaRegenPerSec": 26,
+  "staminaRegenDelay": 0.9,
+  "sprintStaminaCostPerSec": 18,
+  "jumpStaminaCost": 12,
+  "dodgeStaminaCost": 22,
+  "dodgeSpeed": 13.5,
+  "dodgeDuration": 0.28,
+  "dodgeIFrameStart": 0.03,
+  "dodgeIFrameEnd": 0.22,
+  "dodgeCooldown": 0.45,
+  "walkSpeed": 4.5,
+  "sprintSpeed": 7.5,
+  "jumpVelocity": 6.8,
+  "gravity": 20.0,
+  "capsuleHalfHeight": 0.55,
+  "capsuleRadius": 0.35,
+  "lightAttacks": [
+    {
+      "damage": 18,
+      "staminaCost": 14,
+      "windup": 0.14,
+      "active": 0.14,
+      "recovery": 0.24,
+      "reach": 1.85,
+      "radius": 0.85,
+      "lungeSpeed": 3.5
+    },
+    {
+      "damage": 22,
+      "staminaCost": 16,
+      "windup": 0.15,
+      "active": 0.14,
+      "recovery": 0.26,
+      "reach": 1.95,
+      "radius": 0.9,
+      "lungeSpeed": 4.0
+    },
+    {
+      "damage": 30,
+      "staminaCost": 20,
+      "windup": 0.2,
+      "active": 0.16,
+      "recovery": 0.36,
+      "reach": 2.1,
+      "radius": 1.0,
+      "lungeSpeed": 5.2
+    }
+  ],
+  "heavyAttack": {
+    "damage": 48,
+    "staminaCost": 32,
+    "windup": 0.36,
+    "active": 0.18,
+    "recovery": 0.44,
+    "reach": 2.25,
+    "radius": 1.15,
+    "lungeSpeed": 6.0
+  }
+}

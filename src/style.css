@@ -1,0 +1,130 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+}
+
+html,
+body,
+#app {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #0d0f14;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: #e6e2d8;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#hud {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+
+.bars-container {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.bar-track {
+  width: 240px;
+  height: 14px;
+  background: rgba(15, 17, 22, 0.85);
+  border: 1px solid rgba(212, 197, 169, 0.35);
+  padding: 2px;
+}
+
+.bar-track.stamina {
+  width: 190px;
+  height: 10px;
+}
+
+.bar-fill {
+  height: 100%;
+  width: 100%;
+  transition: width 0.08s linear;
+}
+
+.bar-fill.health {
+  background: #9e2a2b;
+}
+
+.bar-fill.stamina {
+  background: #4f772d;
+}
+
+.embers-counter {
+  position: absolute;
+  bottom: 24px;
+  right: 24px;
+  background: rgba(15, 17, 22, 0.85);
+  border: 1px solid rgba(212, 197, 169, 0.35);
+  padding: 8px 16px;
+  font-size: 16px;
+  letter-spacing: 0.08em;
+  color: #f4a261;
+}
+
+.fps-counter {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: rgba(15, 17, 22, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 6px 10px;
+  font-family: monospace;
+  font-size: 13px;
+  color: #90be6d;
+}
+
+.crosshair {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 4px;
+  height: 4px;
+  background: rgba(230, 226, 216, 0.7);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.lock-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 12, 16, 0.75);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.lock-overlay.hidden {
+  display: none;
+}
+
+.lock-overlay h1 {
+  font-size: 28px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #e6e2d8;
+}
+
+.lock-overlay p {
+  font-size: 14px;
+  color: #a8a296;
+}

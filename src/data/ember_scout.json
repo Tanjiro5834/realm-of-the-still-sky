@@ -1,0 +1,20 @@
+{
+  "id": "ember_scout",
+  "name": "Ember Scout",
+  "maxHealth": 75,
+  "maxStamina": 100,
+  "walkSpeed": 3.2,
+  "sprintSpeed": 5.4,
+  "jumpVelocity": 0,
+  "gravity": 20.0,
+  "capsuleHalfHeight": 0.55,
+  "capsuleRadius": 0.35,
+  "emberDrop": 25,
+  "aggroRange": 13.0,
+  "attackRange": 1.85,
+  "attackDamage": 18,
+  "windupDuration": 0.65,
+  "activeDuration": 0.18,
+  "recoveryDuration": 0.6,
+  "attackCooldown": 0.9
+}
